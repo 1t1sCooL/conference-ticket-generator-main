@@ -45,7 +45,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Vercel](https://conference-ticket-generator-main.vercel.app/)
+- Solution URL: [Vercel](https://conference-ticket-generator-main-three.vercel.app/)
 - Live Site URL: [mmalabugin.ru/ConferenceTicketGenerator](https://mmalabugin.ru/ConferenceTicketGenerator/)
 
 ## My process

@@ -1,7 +1,7 @@
 import { Config } from '@stencil/core';
 
 // Only the path matters: prerendering needs an absolute URL, and its pathname becomes the output folder inside www/.
-const BASE_PATH = process.env.BASE_PATH ?? '/';
+const BASE_PATH = process.env.BASE_PATH ?? '/ConferenceTicketGenerator/';
 const BASE_URL = new URL(BASE_PATH, 'https://mmalabugin.ru').href;
 
 export const config: Config = {

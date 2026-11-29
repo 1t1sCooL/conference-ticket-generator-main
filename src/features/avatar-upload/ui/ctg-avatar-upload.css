@@ -1,0 +1,103 @@
+:host {
+  display: block;
+}
+
+.dropzone {
+  position: relative;
+  border: 1px dashed var(--color-neutral-500);
+  border-radius: var(--radius-md);
+  background-color: var(--surface-glass);
+  -webkit-backdrop-filter: blur(0.3125rem);
+  backdrop-filter: blur(0.3125rem);
+}
+
+.dropzone:hover,
+.dropzone--dragging {
+  background-color: var(--surface-glass-hover);
+}
+
+.dropzone--dragging {
+  border-color: var(--color-neutral-300);
+}
+
+.dropzone:has(.dropzone__input:focus-visible) {
+  box-shadow: var(--focus-ring);
+}
+
+.dropzone__trigger,
+.dropzone--filled {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.125rem 1rem;
+}
+
+.dropzone__trigger {
+  cursor: pointer;
+}
+
+.dropzone__frame {
+  display: grid;
+  place-items: center;
+  width: 3.125rem;
+  height: 3.125rem;
+  overflow: hidden;
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-md);
+  background-color: var(--surface-control);
+}
+
+.dropzone__preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dropzone__text {
+  color: var(--color-neutral-300);
+  font-size: 1.125rem;
+  line-height: 1.375rem;
+  text-align: center;
+}
+
+.dropzone__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.dropzone__action {
+  padding: 0.25rem 0.5rem;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background-color: var(--surface-control);
+  color: var(--color-neutral-0);
+  font-size: 0.75rem;
+  line-height: 1.2;
+  letter-spacing: -0.0125rem;
+}
+
+.dropzone__action--remove {
+  color: var(--color-neutral-300);
+  text-decoration: underline;
+  text-underline-offset: 0.1875rem;
+}
+
+.dropzone__action:hover {
+  background-color: var(--surface-glass-hover);
+  text-decoration: underline;
+}
+
+.dropzone__action:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dropzone,
+  .dropzone__action {
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+  }
+}

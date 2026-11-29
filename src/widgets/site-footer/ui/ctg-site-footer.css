@@ -1,0 +1,33 @@
+:host {
+  display: block;
+}
+
+.site-footer {
+  padding-block: 1.5rem;
+  color: var(--color-neutral-300);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.site-footer a {
+  color: var(--color-neutral-0);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 0.125rem;
+}
+
+.site-footer a:hover {
+  color: var(--color-orange-500);
+}
+
+.site-footer a:focus-visible {
+  outline: 0.125rem solid var(--color-neutral-500);
+  outline-offset: 0.1875rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .site-footer a {
+    transition: color 0.15s ease;
+  }
+}

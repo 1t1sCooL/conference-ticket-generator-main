@@ -1,0 +1,52 @@
+:host {
+  display: block;
+  padding-bottom: 4.25rem;
+}
+
+.ticket-form__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 28.75rem;
+  margin: 2.7625rem auto 0;
+}
+
+.ticket-form__submit {
+  height: 3.375rem;
+  padding: 0.25rem 1rem 0;
+  border: 0;
+  border-radius: var(--radius-md);
+  background-color: var(--color-orange-500);
+  color: var(--color-neutral-900);
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.0125rem;
+}
+
+.ticket-form__submit:hover {
+  background-color: var(--color-orange-700);
+  box-shadow: 0 0.25rem 0 hsl(8 100% 11%);
+}
+
+.ticket-form__submit:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 0.1875rem var(--color-neutral-900), 0 0 0 0.25rem var(--color-neutral-0);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ticket-form__submit {
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+  }
+}
+
+@media (max-width: 40em) {
+  :host {
+    padding-bottom: 2.9375rem;
+  }
+
+  .ticket-form__form {
+    margin-top: 2.5rem;
+  }
+}

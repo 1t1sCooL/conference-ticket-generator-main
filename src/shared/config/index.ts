@@ -1,0 +1,1 @@
+export { ASSETS_DIR, AVATAR_ACCEPTED_TYPES, AVATAR_MAX_BYTES, CONFERENCE } from './conference';

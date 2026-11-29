@@ -1,0 +1,51 @@
+.page-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.page-intro__title {
+  max-width: 50rem;
+  font-size: 3.75rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.0625rem;
+}
+
+.page-intro__title:focus {
+  outline: none;
+}
+
+.page-intro__text {
+  margin-top: 1.3125rem;
+  color: var(--color-neutral-300);
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.03125rem;
+}
+
+.page-intro__accent {
+  color: var(--color-orange-500);
+}
+
+.page-intro__gradient {
+  background: var(--gradient-text);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (max-width: 40em) {
+  .page-intro__title {
+    font-size: 1.875rem;
+  }
+
+  .page-intro__text {
+    margin-top: 1.25rem;
+    font-size: 1.25rem;
+  }
+}

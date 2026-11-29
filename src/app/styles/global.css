@@ -1,0 +1,85 @@
+@import './fonts.css';
+
+:root {
+  --color-neutral-0: hsl(0 0% 100%);
+  --color-neutral-300: hsl(252 6% 83%);
+  --color-neutral-500: hsl(245 15% 58%);
+  --color-neutral-700: hsl(245 19% 35%);
+  --color-neutral-900: hsl(248 70% 10%);
+  --color-orange-500: hsl(7 88% 67%);
+  --color-orange-700: hsl(7 71% 60%);
+  --gradient-text: linear-gradient(90deg, hsl(7 86% 67%) 0%, hsl(0 0% 100%) 100%);
+
+  --surface-glass: hsl(0 0% 100% / 0.08);
+  --surface-glass-hover: hsl(0 0% 100% / 0.2);
+  --surface-control: hsl(0 0% 100% / 0.1);
+  --border-control: hsl(0 0% 100% / 0.2);
+
+  --font-family-base: 'Inconsolata', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.75rem;
+
+  --focus-ring: 0 0 0 0.1875rem var(--color-neutral-900), 0 0 0 0.3125rem var(--color-neutral-500);
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-neutral-900);
+  color: var(--color-neutral-0);
+  font-family: var(--font-family-base);
+  font-size: 1.25rem;
+  line-height: 1.2;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}

@@ -1,0 +1,179 @@
+:host {
+  display: block;
+}
+
+.ticket {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 37.5rem;
+  max-width: 100%;
+  aspect-ratio: 600 / 280;
+  padding: 1.875rem 1.5rem 1.5rem;
+}
+
+.ticket::before,
+.ticket::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.ticket::before {
+  border-radius: var(--radius-md);
+  -webkit-backdrop-filter: blur(0.625rem);
+  backdrop-filter: blur(0.625rem);
+}
+
+.ticket::after {
+  background: url('assets/images/pattern-ticket.svg') center / 100% 100% no-repeat;
+}
+
+.ticket__event {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.3125rem;
+}
+
+.ticket__mark {
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.ticket__title {
+  margin-top: -0.25rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.0625rem;
+}
+
+.ticket__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.9375rem;
+  margin-top: 0.875rem;
+  color: var(--color-neutral-300);
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.ticket__attendee {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.ticket__avatar {
+  flex-shrink: 0;
+  width: 5rem;
+  height: 5rem;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+}
+
+.ticket__person {
+  min-width: 0;
+}
+
+.ticket__name {
+  overflow: hidden;
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ticket__github {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.375rem;
+  color: var(--color-neutral-300);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.03125rem;
+}
+
+.ticket__github-icon {
+  flex-shrink: 0;
+  width: 1.375rem;
+  height: 1.4375rem;
+}
+
+.ticket__number {
+  position: absolute;
+  top: 50%;
+  right: 2.5rem;
+  transform: translateY(-50%);
+  color: var(--color-neutral-500);
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1;
+  writing-mode: vertical-rl;
+}
+
+@media (max-width: 40em) {
+  .ticket {
+    width: 100%;
+    padding: 1.25rem 1rem 1rem;
+  }
+
+  .ticket__event {
+    gap: 0.75rem;
+  }
+
+  .ticket__mark {
+    width: 1.8125rem;
+    height: 1.8125rem;
+  }
+
+  .ticket__title {
+    margin-top: -0.1875rem;
+    font-size: 1.5rem;
+  }
+
+  .ticket__meta {
+    gap: 0 0.4375rem;
+    margin-top: 0.625rem;
+    font-size: 0.875rem;
+  }
+
+  .ticket__attendee {
+    gap: 0.75rem;
+  }
+
+  .ticket__avatar {
+    width: 2.8125rem;
+    height: 2.8125rem;
+    border-radius: 0.5rem;
+  }
+
+  .ticket__name {
+    font-size: 1.125rem;
+  }
+
+  .ticket__github {
+    gap: 0.25rem;
+    margin-top: 0.25rem;
+    font-size: 0.875rem;
+    letter-spacing: 0;
+  }
+
+  .ticket__github-icon {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .ticket__number {
+    right: 1.1875rem;
+    font-size: 1.25rem;
+  }
+}

@@ -1,0 +1,101 @@
+:host {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.decor {
+  position: absolute;
+  inset: 0;
+  background: url('assets/images/background-desktop.webp') center top / cover no-repeat;
+}
+
+.decor img {
+  position: absolute;
+  max-width: none;
+}
+
+.decor__lines {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 47.6875rem;
+  background: linear-gradient(90deg, hsl(0 0% 100% / 0.15) 1px, transparent 1px) calc(50% - 0.5px) 0 / 81px 100% repeat-x;
+  -webkit-mask-image: linear-gradient(#000, transparent);
+  mask-image: linear-gradient(#000, transparent);
+}
+
+.decor__circle {
+  width: 13.5625rem;
+  height: 13.5625rem;
+}
+
+.decor__circle--top {
+  top: -5.34375rem;
+  left: 2.71875rem;
+}
+
+.decor__circle--middle {
+  top: 33.34375rem;
+  left: calc(50% + 13.65625rem);
+}
+
+.decor__squiggle-top {
+  top: 4.75rem;
+  right: 0;
+  width: 27.875rem;
+  height: 13rem;
+}
+
+.decor__squiggle-bottom {
+  bottom: 0;
+  left: 0;
+  width: 51.5625rem;
+  height: 29.75rem;
+}
+
+@media (max-width: 64em) {
+  .decor {
+    background-image: url('assets/images/background-tablet.webp');
+    background-position: center bottom;
+  }
+
+  .decor__squiggle-bottom {
+    width: min(47.5rem, 76vw);
+    height: auto;
+  }
+}
+
+@media (max-width: 40em) {
+  .decor {
+    background-image: url('assets/images/background-mobile.webp');
+  }
+
+  .decor__lines {
+    height: 32.375rem;
+    background-position: calc(50% - 1px) 0;
+    background-size: 55px 100%;
+  }
+
+  .decor__circle {
+    width: 6.625rem;
+    height: 6.625rem;
+  }
+
+  .decor__circle--top {
+    top: -1.875rem;
+    left: -1.28125rem;
+  }
+
+  .decor__circle--middle {
+    top: 34.25rem;
+    left: calc(50% + 7.78125rem);
+  }
+
+  .decor__squiggle-top {
+    top: 1.5rem;
+    width: 7.25rem;
+    height: 3.375rem;
+  }
+}

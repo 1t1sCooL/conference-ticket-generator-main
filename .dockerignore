@@ -1,0 +1,15 @@
+node_modules
+www
+dist
+.stencil
+.git
+.vercel
+design
+preview.jpg
+screenshot-desktop.png
+screenshot-mobile.png
+README.md
+coverage
+*.log
+*.tsbuildinfo
+.eslintcache
